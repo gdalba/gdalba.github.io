@@ -4,7 +4,7 @@ navbar_name: "Gabriel Dall'Alba"
 
 positions:
 - logo: /assets/images/badges/ubc-logo.png  # Logo is optional
-  name: Lecturer SCIE 113 & Science One 
+  name: Lecturer SCIE 113 & Science One. Killam Teaching Nominee 2026. 
 - logo: /assets/images/badges/ubc-logo.png
   name: Education Researcher
 
@@ -32,9 +32,9 @@ short_bio: >-
   <p>
     I arrived in Canada 🇨🇦 in August 2020 and embarked on a journey to become a skillful scientist and member of the academic ecosphere of Vancouver. I bring collegiality, creativity, and a strong work ethic to my research and teaching. I am passionate about the intersection of science and education, and I strive to make a positive impact in both fields. 
   <p>
-    A few professional passions can describe me:
+    A few professional milestones can describe me:
   <p>
-  👨‍🏫<strong style="color:#440154;">Teaching</strong>: I have been a sessional lecturer for two courses at UBC: <a href="https://science.ubc.ca/students/SCIE113" target="_blank">First-Year Seminar in Science (SCIE 113)</a> and <a href="https://biologyprogram-2023.sites.olt.ubc.ca/files/2023/02/Syllabus_BIOL180_2023.pdf" target="_blank">Thinking Like a Life Scientist (BIOL 180)</a>; I delivered guest lectures to <a href="https://biologyprogram-2023.sites.olt.ubc.ca/files/2022/09/Syllabus_BIOL336_2022.pdf" targed="_blank">Fundamentals of Evolutionary Biology (BIOL 336)</a>; In 2025, I will be joining the fascinating <a href="https://scienceone.ubc.ca/" target="_blank">Science One Program</a> as a lecturer of the Scientific Thinking & Literacy component!
+  👨‍🏫<strong style="color:#440154;">Teaching</strong>: I have been a sessional lecturer for two courses at UBC: <a href="https://science.ubc.ca/students/SCIE113" target="_blank">First-Year Seminar in Science (SCIE 113)</a> and <a href="https://biologyprogram-2023.sites.olt.ubc.ca/files/2023/02/Syllabus_BIOL180_2023.pdf" target="_blank">Thinking Like a Life Scientist (BIOL 180)</a>; I delivered guest lectures to <a href="https://biologyprogram-2023.sites.olt.ubc.ca/files/2022/09/Syllabus_BIOL336_2022.pdf" targed="_blank">Fundamentals of Evolutionary Biology (BIOL 336)</a>; In 2025, I joined the fascinating <a href="https://scienceone.ubc.ca/" target="_blank">Science One Program</a> as a sessional lecturer of the Scientific Thinking & Literacy component!
   <p>
   🔬<strong style="color:#472d7b;">Research</strong>: I have been involved in various research projects, more recently with the genome annotation of a high-quality assembly of the ctenophore Mnemiopsis leidyi at the <a href="https://plotkinlab.phas.ubc.ca/" target=_blank">Plotkin lab</a>;
   <p>
@@ -85,7 +85,9 @@ experience:
   date: June 2014 - August 2020
 
 awards:
-- name: Faculty of Science Highest Student Experience of Instruction Scores 
+- name: Faculty of Science Killam Teaching Nominee 2026
+  date: 2026
+- name: Faculty of Science Top Student Experience of Instruction (SEI) Scores 
   date: 2024, 2025
 - name: Faculty of Science Graduate Award (for outstanding academic achievements) 
   date: 2020-2022
