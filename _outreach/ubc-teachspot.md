@@ -3,7 +3,7 @@ title: "Interview for UBC Bio News “Teaching Spotlight: Getting to Know Divers
 date_range: "2022"
 image: "/assets/images/outreach/ubc-logo.jpg"
 category: "community-engagement"
-excerpt: "A career talk at the University of Caxias do Sul about the path through a Biology Bachelor's degree."
+excerpt: "Takuji Usui and I were invited to talk about some of the activities that involves inclusion, diversity, equity, and accessibility (IDEA) we used to conduct as Teaching Assistants of the course BIOL 336 - Fundamentals of Evolutionary Biology, at The University of British Columbia."
 links:
   - name: "Check out the interview here!"
     url: "https://blogs.ubc.ca/bionews/2022/03/teaching-spotlight-getting-to-know-diverse-scientists-in-biol-336/"
