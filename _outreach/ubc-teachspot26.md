@@ -3,7 +3,7 @@ title: "Interview for UBC Bio News “Teaching Spotlight – Using a Demarcation
 date_range: "2026"
 image: "/assets/images/outreach/ubc-logo.jpg"
 category: "community-engagement"
-excerpt: "Recruiting first-year students to solve a centuries-old problem!
+excerpt: "Recruiting first-year students to solve a centuries-old problem!"
 links:
   - name: "Check out the interview here!"
     url: "https://blogs.ubc.ca/bionews/2026/11/teaching-spotlight-using-a-demarcation-card-game-to-explore-what-counts-as-science/"
