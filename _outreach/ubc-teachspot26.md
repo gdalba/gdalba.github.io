@@ -1,6 +1,6 @@
 ---
 title: "Interview for UBC Bio News “Teaching Spotlight – Using a Demarcation Card Game to Explore What Counts as Science"
-date_range: "2022"
+date_range: "2026"
 image: "/assets/images/outreach/ubc-logo.jpg"
 category: "community-engagement"
 excerpt: "Recruiting first-year students to solve a centuries-old problem!
